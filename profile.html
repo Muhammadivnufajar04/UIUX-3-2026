@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I4F - Directory Profile Page | Muhammad Ibnu Fajar</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #fdf6f8; padding: 20px; color: #1f2937; }
+        fieldset.wrapper { background-color: #ffffff; border: 2px solid #333; max-width: 960px; margin: 0 auto; padding: 26px; border-radius: 6px; }
+        legend { font-weight: bold; font-size: 1.1em; padding: 0 10px; color: #9d174d; }
+        .profile-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid #f3d5e0; }
+        .profile-photo img { width: 180px; height: 180px; object-fit: cover; border: 2px solid #333; border-radius: 6px; }
+        .profile-info { flex: 1; }
+        .profile-info h1 { margin: 0 0 10px 0; font-size: 28px; color: #111827; }
+        .profile-info table td { padding: 4px 10px 4px 0; vertical-align: top; }
+        .profile-categories { text-align: right; min-width: 150px; background: #fdf2f6; padding: 12px 14px; border-radius: 6px; border: 1px solid #fbcfe8; }
+        .profile-categories h3 { margin: 0 0 8px 0; color: #9d174d; border-bottom: 1px solid #f9a8d4; padding-bottom: 4px; }
+        .profile-categories ul { list-style: none; padding: 0; margin: 0; line-height: 1.7; }
+        .profile-description { line-height: 1.7; text-align: justify; margin-bottom: 24px; }
+        .profile-description p { margin-bottom: 12px; }
+        .profile-footer { display: flex; justify-content: space-between; gap: 18px; align-items: stretch; }
+        .media-card { flex: 1; border: 1px solid #d1d5db; border-radius: 6px; padding: 10px; background: #fafafa; }
+        .media-card svg, .media-card canvas { width: 100%; border-radius: 4px; display: block; }
+        .media-gallery { flex: 1; border: 1px solid #d1d5db; border-radius: 6px; padding: 10px; background: #fafafa; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+        .media-gallery img { width: 100%; height: 84px; object-fit: cover; border: 1px solid #333; border-radius: 4px; }
+        fieldset.media-attachments { flex: 1; margin: 0; padding: 14px; border: 1px solid #333; border-radius: 6px; background: #fff; }
+        .media-attachments ul { list-style: none; padding: 0; margin: 0; line-height: 2; }
+        .media-attachments a { text-decoration: none; color: #9d174d; font-weight: 500; }
+        .media-attachments a:hover { text-decoration: underline; }
+        @media (max-width: 820px) { .profile-header, .profile-footer { flex-direction: column; } .profile-categories { text-align: left; } }
+    </style>
+</head>
+<body>
+    <fieldset class="wrapper">
+        <legend>I4F - Directory Profile Page</legend>
+        <header class="profile-header">
+            <div class="profile-photo">
+                <img src="assets/img/avatar.svg" alt="Foto Profil Muhammad Ibnu Fajar">
+            </div>
+            <div class="profile-info">
+                <h1>Muhammad Ibnu Fajar</h1>
+                <table id="kontak">
+                    <tr><td colspan="2">NIM: 0110224214 &bull; S1 Teknik Informatika</td></tr>
+                    <tr><td colspan="2">STT Terpadu Nurul Fikri</td></tr>
+                    <tr><td colspan="2">Cijujung, Kab. Bogor, Jawa Barat</td></tr>
+                    <tr><td><strong>Email:</strong></td><td><a href="mailto:ibnu.fajar@student.nurulfikri.ac.id">ibnu.fajar@student.nurulfikri.ac.id</a></td></tr>
+                    <tr><td><strong>Telephone:</strong></td><td>+62 812-0000-0214</td></tr>
+                </table>
+            </div>
+            <aside class="profile-categories">
+                <h3>Categories</h3>
+                <ul>
+                    <li>UI/UX Design</li>
+                    <li>HTML5 &amp; CSS3</li>
+                    <li>Workflow n8n</li>
+                    <li>Machine Learning</li>
+                </ul>
+            </aside>
+        </header>
+        <article class="profile-description">
+            <section>
+                <p>
+                    Saya adalah mahasiswa S1 Teknik Informatika di STT Terpadu Nurul Fikri (NIM 0110224214) yang berfokus pada pengembangan antarmuka web, perancangan UI/UX, serta rekayasa sistem berbasis data. Dalam perkuliahan, saya terbiasa menyusun struktur proyek yang rapi, terdokumentasi, dan mudah diuji.
+                </p>
+                <p>
+                    Selain pengembangan web dasar dengan HTML5 dan CSS3, saya juga mengembangkan automasi alur kerja menggunakan n8n, analisis data dengan Python, serta eksperimen model kecerdasan buatan. Halaman profil ini merangkum identitas akademik, galeri dokumentasi, dan berkas pendukung praktikum.
+                </p>
+            </section>
+        </article>
+        <footer class="profile-footer">
+            <div class="media-card">
+                <svg viewBox="0 0 320 180" role="img" aria-label="Preview Video Profil">
+                    <rect width="320" height="180" rx="8" fill="#111827"/>
+                    <circle cx="160" cy="82" r="28" fill="#ec4899"/>
+                    <polygon points="152,68 152,96 176,82" fill="#ffffff"/>
+                    <text x="160" y="136" font-family="Arial, sans-serif" font-size="14" fill="#f9fafb" text-anchor="middle">Showreel Praktikum 3 (01:00)</text>
+                    <rect x="18" y="156" width="284" height="6" rx="3" fill="#374151"/>
+                    <rect x="18" y="156" width="120" height="6" rx="3" fill="#f472b6"/>
+                </svg>
+            </div>
+            <div class="media-gallery">
+                <img src="assets/img/gallery-1.svg" alt="Galeri 1">
+                <img src="assets/img/gallery-2.svg" alt="Galeri 2">
+                <img src="assets/img/gallery-3.svg" alt="Galeri 3">
+                <img src="assets/img/gallery-4.svg" alt="Galeri 4">
+            </div>
+            <fieldset class="media-attachments">
+                <legend>Attachments</legend>
+                <ul>
+                    <li><a href="assets/media/intro-audio.wav" download>Download Audio Perkenalan</a></li>
+                    <li><a href="assets/docs/cv-muhammad-ibnu-fajar.pdf" download>Download CV (PDF)</a></li>
+                    <li><a href="assets/docs/portofolio-praktikum3.pdf" download>Download Portofolio (PDF)</a></li>
+                    <li><a href="assets/docs/sertifikat-web.pdf" download>Download Ringkasan (PDF)</a></li>
+                </ul>
+            </fieldset>
+        </footer>
+    </fieldset>
+</body>
+</html>

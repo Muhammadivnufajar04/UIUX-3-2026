@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout HTML5 - Praktikum 3</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; padding: 12px; background-color: #ffffff; color: #111827; }
+        header {
+            background-color: #FFFF00; border: 1px solid #000; padding: 16px 20px;
+            display: flex; align-items: center; gap: 16px; margin-bottom: 10px;
+        }
+        header img { width: 52px; height: 52px; border-radius: 10px; object-fit: cover; }
+        nav { background-color: #99FF33; border: 1px solid #000; padding: 10px 20px; margin-bottom: 10px; }
+        nav a { margin-right: 22px; text-decoration: none; color: #000; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .container { display: flex; gap: 10px; margin-bottom: 10px; }
+        article { flex: 2.2; background-color: #FFCC66; border: 1px solid #000; padding: 16px; }
+        article h2 { margin-bottom: 14px; }
+        section { background-color: #FFDD88; border: 1px solid #000; padding: 14px; margin-bottom: 10px; }
+        section:last-child { margin-bottom: 0; }
+        aside { flex: 1; background-color: #00CCCC; border: 1px solid #000; padding: 16px; text-align: center; }
+        aside img { width: 100%; max-width: 320px; border: 2px solid #ffffff; margin-top: 12px; border-radius: 8px; }
+        footer { background-color: #FFFF00; border: 1px solid #000; padding: 12px 20px; text-align: center; font-weight: bold; }
+        @media (max-width: 768px) { .container { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="assets/img/logo.svg" alt="Logo STT-NF">
+        <div>
+            <h1>Portal Praktikum Web - Muhammad Ibnu Fajar</h1>
+            <small>NIM: 0110224214 &bull; S1 Teknik Informatika</small>
+        </div>
+    </header>
+    <nav>
+        <a href="layout-html5.html">Home</a>
+        <a href="profile.html">Profil</a>
+        <a href="#artikel">Artikel</a>
+        <a href="#galeri">Galeri</a>
+        <a href="profile.html#kontak">Kontak</a>
+    </nav>
+    <div class="container">
+        <article id="artikel">
+            <h2>Artikel Utama</h2>
+            <section>
+                <h3>Section 1: Semantic HTML5</h3>
+                <p>Penggunaan elemen semantik seperti header, nav, article, section, aside, dan footer meningkatkan keterbacaan struktur serta aksesibilitas halaman web.</p>
+            </section>
+            <section>
+                <h3>Section 2: Flexbox &amp; Grid</h3>
+                <p>Tata letak modern memanfaatkan Flexbox untuk baris/kolom dinamis dan Grid untuk galeri multimedia agar tetap rapi di berbagai ukuran layar.</p>
+            </section>
+            <section>
+                <h3>Section 3: Workflow GitLab</h3>
+                <p>Seluruh aset lokal, stylesheet, dan dokumen praktikum dikelola dalam satu folder proyek agar siap di-commit dan dipublikasikan.</p>
+            </section>
+        </article>
+        <aside id="galeri">
+            <h3>Aside (Multimedia Foto)</h3>
+            <p>Dokumentasi layout &amp; antarmuka:</p>
+            <img src="assets/img/aside-1.svg" alt="Ilustrasi UI/UX Layout">
+            <img src="assets/img/aside-2.svg" alt="Ilustrasi Responsive Web">
+        </aside>
+    </div>
+    <footer>Dev By Muhammad Ibnu Fajar (0110224214) &copy; 2026</footer>
+</body>
+</html>
